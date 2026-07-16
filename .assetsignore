@@ -1,0 +1,9 @@
+.git
+.claude
+node_modules
+scripts
+reference
+docs
+*.md
+.gitignore
+.assetsignore
