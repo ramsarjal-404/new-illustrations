@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 800" width="1024" height="800" role="img" aria-label="Drag and Drop blank state illustration">
+<title>Drag and Drop</title>
+<desc>Use for a drag-and-drop upload area.</desc>
+<defs>
+  <linearGradient id="gTop" x1="0.15" y1="0" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#F8F9FD"/><stop offset="100%" stop-color="#E1E5F1"/>
+  </linearGradient>
+  <linearGradient id="gFace" x1="0.15" y1="0" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#EDF0F7"/><stop offset="100%" stop-color="#D5DAEB"/>
+  </linearGradient>
+  <linearGradient id="gLav" x1="0.15" y1="0" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#DEE2F2"/><stop offset="100%" stop-color="#B8C0E2"/>
+  </linearGradient>
+  <linearGradient id="gLavDeep" x1="0.15" y1="0" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#BEC6E4"/><stop offset="100%" stop-color="#97A0CE"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0.1" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#CEDEC7"/><stop offset="100%" stop-color="#A1C099"/>
+  </linearGradient>
+  <linearGradient id="gGreenDeep" x1="0.1" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#ABC8A3"/><stop offset="100%" stop-color="#86AE7E"/>
+  </linearGradient>
+  <linearGradient id="gPearl" x1="0.15" y1="0" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#FEFEFF"/><stop offset="100%" stop-color="#EDEFF7"/>
+  </linearGradient>
+  <linearGradient id="gBlue" x1="0.15" y1="0" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#D9E6F6"/><stop offset="100%" stop-color="#AFCBEA"/>
+  </linearGradient>
+  <linearGradient id="gMetal" x1="0.1" y1="0" x2="0.9" y2="1">
+    <stop offset="0%" stop-color="#E3E7F1"/><stop offset="100%" stop-color="#BEC5DC"/>
+  </linearGradient>
+  <linearGradient id="gInner" x1="0.15" y1="0" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#E8EBF4"/><stop offset="100%" stop-color="#D9DEEE"/>
+  </linearGradient>
+  <linearGradient id="gSheen" x1="0.1" y1="0" x2="0.35" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.6"/>
+    <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="gOcc" x1="0.4" y1="0.35" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#8892C6" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#8892C6" stop-opacity="0.22"/>
+  </linearGradient>
+  <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect x="0" y="0" width="1024" height="800" rx="0" fill="#FFFFFF" />
+  <g transform="translate(302,238) scale(0.92)">
+    <ellipse cx="0" cy="6" rx="46" ry="20" fill="#E7E9F4" />
+    <circle cx="-22" cy="0" r="20" fill="#E7E9F4" />
+    <circle cx="4" cy="-8" r="26" fill="#E7E9F4" />
+    <circle cx="30" cy="2" r="18" fill="#E7E9F4" />
+    <ellipse cx="-4" cy="-7" rx="32" ry="13" fill="#F1F2F9" opacity="0.55"/></g> <g transform="translate(742,288) scale(0.8)">
+    <ellipse cx="0" cy="6" rx="46" ry="20" fill="#E7E9F4" />
+    <circle cx="-22" cy="0" r="20" fill="#E7E9F4" />
+    <circle cx="4" cy="-8" r="26" fill="#E7E9F4" />
+    <circle cx="30" cy="2" r="18" fill="#E7E9F4" />
+    <ellipse cx="-4" cy="-7" rx="32" ry="13" fill="#F1F2F9" opacity="0.55"/></g> <g transform="translate(224,338) scale(0.56)">
+    <ellipse cx="0" cy="6" rx="46" ry="20" fill="#E7E9F4" />
+    <circle cx="-22" cy="0" r="20" fill="#E7E9F4" />
+    <circle cx="4" cy="-8" r="26" fill="#E7E9F4" />
+    <circle cx="30" cy="2" r="18" fill="#E7E9F4" />
+    <ellipse cx="-4" cy="-7" rx="32" ry="13" fill="#F1F2F9" opacity="0.55"/></g> <g transform="translate(812,232) scale(0.54)">
+    <ellipse cx="0" cy="6" rx="46" ry="20" fill="#E7E9F4" />
+    <circle cx="-22" cy="0" r="20" fill="#E7E9F4" />
+    <circle cx="4" cy="-8" r="26" fill="#E7E9F4" />
+    <circle cx="30" cy="2" r="18" fill="#E7E9F4" />
+    <ellipse cx="-4" cy="-7" rx="32" ry="13" fill="#F1F2F9" opacity="0.55"/></g>
+  <g opacity="0.85">
+    <line x1="285" y1="262" x2="299" y2="262" stroke="#CBD0E6" stroke-width="3" stroke-linecap="round" /><line x1="292" y1="255" x2="292" y2="269" stroke="#CBD0E6" stroke-width="3" stroke-linecap="round" /> <line x1="736" y1="292" x2="748" y2="292" stroke="#CBD0E6" stroke-width="3" stroke-linecap="round" /><line x1="742" y1="286" x2="742" y2="298" stroke="#CBD0E6" stroke-width="3" stroke-linecap="round" /> <line x1="684" y1="508" x2="696" y2="508" stroke="#CBD0E6" stroke-width="3" stroke-linecap="round" /><line x1="690" y1="502" x2="690" y2="514" stroke="#CBD0E6" stroke-width="3" stroke-linecap="round" />
+    <circle cx="268" cy="372" r="7" fill="none" stroke="#CBD0E6" stroke-width="3"/> <circle cx="756" cy="430" r="7" fill="none" stroke="#CBD0E6" stroke-width="3"/> <circle cx="330" cy="182" r="6" fill="none" stroke="#CBD0E6" stroke-width="3"/>
+    <circle cx="250" cy="306" r="4" fill="#CBD0E6" /> <circle cx="786" cy="356" r="4" fill="#CBD0E6" /> <circle cx="392" cy="200" r="3.5" fill="#CBD0E6" /> <circle cx="654" cy="176" r="3.5" fill="#CBD0E6" /> <circle cx="300" cy="520" r="4" fill="#CBD0E6" />
+  </g>
+  <ellipse cx="512" cy="578" rx="156" ry="25" fill="#B7C0E0" opacity="0.5" filter="url(#soft)"/>
+  <g><g transform="translate(512,392) scale(1.48)"><rect x="-132" y="-98" width="264" height="196" rx="20" fill="none" stroke="#B7BEDA" stroke-width="3" stroke-dasharray="8 9" opacity="0.8"/><g transform="translate(2,-8)"><g transform="rotate(-7,0,0)"><path d="M-48 -60 L14 -60 L48 -26 L48 60 L-48 60 Z" fill="url(#gPearl)" />
+    <path d="M14 -60 L14 -26 L48 -26 Z" fill="url(#gInner)" />
+    <path d="M-48 -60 L14 -60 L48 -26 L48 60 L-48 60 Z" fill="url(#gSheen)" /><path d="M-48 -60 L14 -60 L48 -26 L48 60 L-48 60 Z" fill="url(#gOcc)" /><rect x="-26" y="-30" width="52" height="8" rx="4" fill="#D6DBEE" /><rect x="-26" y="-12" width="52" height="8" rx="4" fill="#D6DBEE" /><rect x="-26" y="6" width="31.2" height="8" rx="4" fill="#D6DBEE" /></g></g></g><g transform="translate(588,452) scale(1.35)"><path d="M0 0 L0 42 L11 31 L18 47 L27 43 L20 27 L34 27 Z" fill="url(#gLavDeep)" />
+    <path d="M0 0 L0 42 L11 31 L18 47 L27 43 L20 27 L34 27 Z" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/></g></g>
+  <g transform="translate(300,588)"><g transform="rotate(-18,0,0)"><path d="M0 0 C 18 -6 30 -34 16 -64 C 4 -40 -8 -20 0 0 Z" fill="url(#gGreen)" /></g><g transform="rotate(6,0,0)"><path d="M0 0 C 18 -6 30 -34 16 -64 C 4 -40 -8 -20 0 0 Z" fill="url(#gGreenDeep)" /></g><g transform="rotate(30,0,0)"><path d="M0 0 C 18 -6 30 -34 16 -64 C 4 -40 -8 -20 0 0 Z" fill="url(#gGreen)" /></g>
+    <line x1="0" y1="2" x2="2" y2="-52" stroke="#95AC8D" stroke-width="2.4" stroke-linecap="round" opacity="0.5"/></g>
+  <g transform="translate(340,598) scale(0.85)">
+    <ellipse cx="0" cy="0" rx="18" ry="11" fill="url(#gLavDeep)" />
+    <ellipse cx="-4" cy="-3" rx="10" ry="6" fill="#A7ADC6" opacity="0.55"/>
+    <ellipse cx="26" cy="3" rx="11" ry="7" fill="#9096B0" /></g>
+  <g transform="translate(726,596)">
+    <path d="M-46 0 C -52 -30 -20 -46 0 -40 C 22 -50 52 -30 46 0 Z" fill="url(#gGreen)" />
+    <path d="M0 -40 C 18 -44 40 -28 40 -2 L 0 -2 Z" fill="url(#gGreenDeep)" opacity="0.5"/>
+    <line x1="0" y1="-4" x2="0" y2="-34" stroke="#95AC8D" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+    <line x1="0" y1="-16" x2="14" y2="-26" stroke="#95AC8D" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+    <line x1="0" y1="-22" x2="-12" y2="-32" stroke="#95AC8D" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/></g>
+  <g transform="translate(800,598) scale(0.8)">
+    <path d="M-16 0 L16 0 L12 26 L-12 26 Z" fill="url(#gPearl)" />
+    <rect x="-19" y="-6" width="38" height="10" rx="3" fill="#E4E7F1" />
+    <g transform="rotate(-16,0,0)"><path d="M0 -2 C 14 -8 20 -34 8 -56 C 2 -34 -2 -16 0 -2 Z" fill="url(#gGreen)" /></g>
+    <g transform="rotate(14,0,0)"><path d="M0 -2 C -14 -10 -20 -34 -6 -54 C -2 -32 2 -16 0 -2 Z" fill="url(#gGreenDeep)" /></g>
+    <path d="M0 -2 C 6 -12 4 -34 0 -50 C -4 -34 -6 -12 0 -2 Z" fill="url(#gGreen)" /></g>
+  <g transform="translate(236,602) scale(0.66)"><g transform="rotate(18,0,0)"><path d="M0 0 C -18 -6 -30 -34 -16 -64 C -4 -40 8 -20 0 0 Z" fill="url(#gGreen)" /></g><g transform="rotate(-6,0,0)"><path d="M0 0 C -18 -6 -30 -34 -16 -64 C -4 -40 8 -20 0 0 Z" fill="url(#gGreenDeep)" /></g><g transform="rotate(-30,0,0)"><path d="M0 0 C -18 -6 -30 -34 -16 -64 C -4 -40 8 -20 0 0 Z" fill="url(#gGreen)" /></g>
+    <line x1="0" y1="2" x2="-2" y2="-52" stroke="#95AC8D" stroke-width="2.4" stroke-linecap="round" opacity="0.5"/></g>
+</svg>

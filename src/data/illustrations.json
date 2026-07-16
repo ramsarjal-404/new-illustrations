@@ -1,0 +1,2753 @@
+{
+  "name": "Lepidus Blank State Illustration Library",
+  "version": "1.0.0",
+  "generated": "2026-07-16",
+  "count": 136,
+  "categories": [
+    "General",
+    "Error",
+    "Monitoring",
+    "Identity",
+    "Access",
+    "Data Security",
+    "Compliance",
+    "Reports",
+    "Workflow",
+    "File Actions"
+  ],
+  "stateTypes": [
+    "empty",
+    "error",
+    "security",
+    "identity",
+    "compliance",
+    "reports",
+    "workflow",
+    "action"
+  ],
+  "illustrations": [
+    {
+      "id": "no-data",
+      "title": "No Data",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "data",
+        "empty",
+        "placeholder",
+        "dashboard"
+      ],
+      "description": "Use when a view has no data to display yet.",
+      "useCases": [
+        "Empty tables and lists",
+        "First-run dashboards",
+        "Filtered views with zero rows"
+      ],
+      "file": "public/illustrations/no-data.svg",
+      "slug": "no-data"
+    },
+    {
+      "id": "no-results",
+      "title": "No Results",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "results",
+        "search",
+        "empty",
+        "none"
+      ],
+      "description": "Use when an action or query returns nothing.",
+      "useCases": [
+        "Search returning zero matches",
+        "Query builders",
+        "Report runs with no output"
+      ],
+      "file": "public/illustrations/no-results.svg",
+      "slug": "no-results"
+    },
+    {
+      "id": "no-search-results",
+      "title": "No Search Results",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "search",
+        "query",
+        "results",
+        "empty"
+      ],
+      "description": "Use when a search term matches no records.",
+      "useCases": [
+        "Global search",
+        "Table filters",
+        "Catalog lookups"
+      ],
+      "file": "public/illustrations/no-search-results.svg",
+      "slug": "no-search-results"
+    },
+    {
+      "id": "no-records-found",
+      "title": "No Records Found",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "records",
+        "rows",
+        "empty",
+        "database"
+      ],
+      "description": "Use when no records exist for the current scope.",
+      "useCases": [
+        "CRM record lists",
+        "Audit record views",
+        "Directory queries"
+      ],
+      "file": "public/illustrations/no-records-found.svg",
+      "slug": "no-records-found"
+    },
+    {
+      "id": "no-items",
+      "title": "No Items",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "items",
+        "list",
+        "empty",
+        "box"
+      ],
+      "description": "Use when a collection or list has no items.",
+      "useCases": [
+        "Empty carts and collections",
+        "Inventory lists",
+        "Saved item views"
+      ],
+      "file": "public/illustrations/no-items.svg",
+      "slug": "no-items"
+    },
+    {
+      "id": "empty-folder",
+      "title": "Empty Folder",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "folder",
+        "files",
+        "empty",
+        "storage"
+      ],
+      "description": "Use when a folder contains no files.",
+      "useCases": [
+        "File browsers",
+        "Document repositories",
+        "Storage locations"
+      ],
+      "file": "public/illustrations/empty-folder.svg",
+      "slug": "empty-folder"
+    },
+    {
+      "id": "empty-dashboard",
+      "title": "Empty Dashboard",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "dashboard",
+        "widgets",
+        "empty",
+        "overview"
+      ],
+      "description": "Use for a dashboard with no configured widgets.",
+      "useCases": [
+        "New dashboard setup",
+        "Home overview screens",
+        "Workspace landing"
+      ],
+      "file": "public/illustrations/empty-dashboard.svg",
+      "slug": "empty-dashboard"
+    },
+    {
+      "id": "empty-state-generic",
+      "title": "Empty State",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "empty",
+        "generic",
+        "placeholder",
+        "blank"
+      ],
+      "description": "A neutral, all-purpose empty state.",
+      "useCases": [
+        "Any blank surface",
+        "Reusable fallback",
+        "Undefined content areas"
+      ],
+      "file": "public/illustrations/empty-state-generic.svg",
+      "slug": "empty-state-generic"
+    },
+    {
+      "id": "no-content-yet",
+      "title": "No Content Yet",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "content",
+        "empty",
+        "new",
+        "getting-started"
+      ],
+      "description": "Use before any content has been created.",
+      "useCases": [
+        "New pages",
+        "Draft spaces",
+        "Fresh workspaces"
+      ],
+      "file": "public/illustrations/no-content-yet.svg",
+      "slug": "no-content-yet"
+    },
+    {
+      "id": "nothing-here-yet",
+      "title": "Nothing Here Yet",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "empty",
+        "nothing",
+        "placeholder",
+        "new"
+      ],
+      "description": "Use for a surface that is intentionally empty for now.",
+      "useCases": [
+        "Fresh modules",
+        "Placeholder panels",
+        "Coming-soon areas"
+      ],
+      "file": "public/illustrations/nothing-here-yet.svg",
+      "slug": "nothing-here-yet"
+    },
+    {
+      "id": "no-activity",
+      "title": "No Activity",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "activity",
+        "feed",
+        "empty",
+        "events"
+      ],
+      "description": "Use when there is no activity to show.",
+      "useCases": [
+        "Activity feeds",
+        "Event streams",
+        "User timelines"
+      ],
+      "file": "public/illustrations/no-activity.svg",
+      "slug": "no-activity"
+    },
+    {
+      "id": "no-recent-activity",
+      "title": "No Recent Activity",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "activity",
+        "recent",
+        "empty",
+        "time"
+      ],
+      "description": "Use when nothing has happened recently.",
+      "useCases": [
+        "Recent-activity panels",
+        "Idle workspaces",
+        "Session summaries"
+      ],
+      "file": "public/illustrations/no-recent-activity.svg",
+      "slug": "no-recent-activity"
+    },
+    {
+      "id": "no-history",
+      "title": "No History",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "history",
+        "log",
+        "empty",
+        "past"
+      ],
+      "description": "Use when no historical records exist.",
+      "useCases": [
+        "Version history",
+        "Change logs",
+        "Browsing history"
+      ],
+      "file": "public/illustrations/no-history.svg",
+      "slug": "no-history"
+    },
+    {
+      "id": "no-timeline-events",
+      "title": "No Timeline Events",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "timeline",
+        "events",
+        "empty",
+        "sequence"
+      ],
+      "description": "Use when a timeline has no events.",
+      "useCases": [
+        "Event timelines",
+        "Project histories",
+        "Incident timelines"
+      ],
+      "file": "public/illustrations/no-timeline-events.svg",
+      "slug": "no-timeline-events"
+    },
+    {
+      "id": "no-notifications",
+      "title": "No Notifications",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "notifications",
+        "bell",
+        "empty",
+        "inbox"
+      ],
+      "description": "Use when the notification center is empty.",
+      "useCases": [
+        "Notification bell",
+        "Alert center",
+        "System messages"
+      ],
+      "file": "public/illustrations/no-notifications.svg",
+      "slug": "no-notifications"
+    },
+    {
+      "id": "no-messages",
+      "title": "No Messages",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "messages",
+        "inbox",
+        "empty",
+        "mail"
+      ],
+      "description": "Use when there are no messages in the inbox.",
+      "useCases": [
+        "Inboxes",
+        "Chat threads",
+        "Message centers"
+      ],
+      "file": "public/illustrations/no-messages.svg",
+      "slug": "no-messages"
+    },
+    {
+      "id": "no-attachments",
+      "title": "No Attachments",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "attachments",
+        "files",
+        "empty",
+        "upload"
+      ],
+      "description": "Use when a record has no attached files.",
+      "useCases": [
+        "Ticket attachments",
+        "Email attachments",
+        "Record files"
+      ],
+      "file": "public/illustrations/no-attachments.svg",
+      "slug": "no-attachments"
+    },
+    {
+      "id": "no-components",
+      "title": "No Components",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "components",
+        "configure",
+        "empty",
+        "setup"
+      ],
+      "description": "Use when no components are configured yet.",
+      "useCases": [
+        "Component libraries",
+        "Integration setup",
+        "Module configuration"
+      ],
+      "file": "public/illustrations/no-components.svg",
+      "slug": "no-components"
+    },
+    {
+      "id": "no-widgets",
+      "title": "No Widgets",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "widgets",
+        "dashboard",
+        "empty",
+        "tiles"
+      ],
+      "description": "Use when a dashboard has no widgets added.",
+      "useCases": [
+        "Widget boards",
+        "Customizable layouts",
+        "Home tiles"
+      ],
+      "file": "public/illustrations/no-widgets.svg",
+      "slug": "no-widgets"
+    },
+    {
+      "id": "no-templates",
+      "title": "No Templates",
+      "category": "General",
+      "type": "empty",
+      "tags": [
+        "templates",
+        "layouts",
+        "empty",
+        "presets"
+      ],
+      "description": "Use when no templates are available.",
+      "useCases": [
+        "Template galleries",
+        "Document starters",
+        "Preset libraries"
+      ],
+      "file": "public/illustrations/no-templates.svg",
+      "slug": "no-templates"
+    },
+    {
+      "id": "page-error",
+      "title": "Page Error",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "error",
+        "page",
+        "failure",
+        "broken"
+      ],
+      "description": "Use when a page fails to render correctly.",
+      "useCases": [
+        "404 / 500 pages",
+        "Route errors",
+        "Failed views"
+      ],
+      "file": "public/illustrations/page-error.svg",
+      "slug": "page-error"
+    },
+    {
+      "id": "desktop-error",
+      "title": "Desktop Error",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "error",
+        "desktop",
+        "failure",
+        "warning"
+      ],
+      "description": "Use for a full application-level error.",
+      "useCases": [
+        "App crash screens",
+        "Fatal errors",
+        "Blocking failures"
+      ],
+      "file": "public/illustrations/desktop-error.svg",
+      "slug": "desktop-error"
+    },
+    {
+      "id": "something-went-wrong",
+      "title": "Something Went Wrong",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "error",
+        "generic",
+        "failure",
+        "retry"
+      ],
+      "description": "A generic recoverable error state.",
+      "useCases": [
+        "Retryable failures",
+        "Unexpected errors",
+        "Fallback screens"
+      ],
+      "file": "public/illustrations/something-went-wrong.svg",
+      "slug": "something-went-wrong"
+    },
+    {
+      "id": "failed-to-load-data",
+      "title": "Failed to Load Data",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "error",
+        "load",
+        "data",
+        "failure"
+      ],
+      "description": "Use when data could not be loaded.",
+      "useCases": [
+        "Failed fetches",
+        "Timeouts",
+        "Broken data sources"
+      ],
+      "file": "public/illustrations/failed-to-load-data.svg",
+      "slug": "failed-to-load-data"
+    },
+    {
+      "id": "connection-problem",
+      "title": "Connection Problem",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "connection",
+        "network",
+        "error",
+        "offline"
+      ],
+      "description": "Use when a connection cannot be established.",
+      "useCases": [
+        "Network errors",
+        "Offline mode",
+        "Lost connections"
+      ],
+      "file": "public/illustrations/connection-problem.svg",
+      "slug": "connection-problem"
+    },
+    {
+      "id": "sync-failed",
+      "title": "Sync Failed",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "sync",
+        "failed",
+        "error",
+        "refresh"
+      ],
+      "description": "Use when synchronization fails.",
+      "useCases": [
+        "Failed syncs",
+        "Replication errors",
+        "Out-of-date data"
+      ],
+      "file": "public/illustrations/sync-failed.svg",
+      "slug": "sync-failed"
+    },
+    {
+      "id": "import-failed",
+      "title": "Import Failed",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "import",
+        "failed",
+        "error",
+        "data"
+      ],
+      "description": "Use when an import operation fails.",
+      "useCases": [
+        "Data imports",
+        "File imports",
+        "Bulk uploads"
+      ],
+      "file": "public/illustrations/import-failed.svg",
+      "slug": "import-failed"
+    },
+    {
+      "id": "export-failed",
+      "title": "Export Failed",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "export",
+        "failed",
+        "error",
+        "download"
+      ],
+      "description": "Use when an export operation fails.",
+      "useCases": [
+        "Report exports",
+        "Data downloads",
+        "File generation"
+      ],
+      "file": "public/illustrations/export-failed.svg",
+      "slug": "export-failed"
+    },
+    {
+      "id": "upload-failed",
+      "title": "Upload Failed",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "upload",
+        "failed",
+        "error",
+        "cloud"
+      ],
+      "description": "Use when a file upload fails.",
+      "useCases": [
+        "File uploads",
+        "Cloud sync",
+        "Media transfers"
+      ],
+      "file": "public/illustrations/upload-failed.svg",
+      "slug": "upload-failed"
+    },
+    {
+      "id": "processing-failed",
+      "title": "Processing Failed",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "processing",
+        "job",
+        "failed",
+        "error"
+      ],
+      "description": "Use when a background job fails to process.",
+      "useCases": [
+        "Job runners",
+        "Pipelines",
+        "Batch processing"
+      ],
+      "file": "public/illustrations/processing-failed.svg",
+      "slug": "processing-failed"
+    },
+    {
+      "id": "broken-integration",
+      "title": "Broken Integration",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "integration",
+        "broken",
+        "error",
+        "connector"
+      ],
+      "description": "Use when an integration is disconnected or broken.",
+      "useCases": [
+        "Third-party integrations",
+        "API connections",
+        "Plugin health"
+      ],
+      "file": "public/illustrations/broken-integration.svg",
+      "slug": "broken-integration"
+    },
+    {
+      "id": "unreachable-source",
+      "title": "Unreachable Source",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "source",
+        "unreachable",
+        "error",
+        "offline"
+      ],
+      "description": "Use when a data source cannot be reached.",
+      "useCases": [
+        "Remote sources",
+        "Endpoints down",
+        "Blocked hosts"
+      ],
+      "file": "public/illustrations/unreachable-source.svg",
+      "slug": "unreachable-source"
+    },
+    {
+      "id": "server-unavailable",
+      "title": "Server Unavailable",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "server",
+        "unavailable",
+        "error",
+        "downtime"
+      ],
+      "description": "Use when a server is down or unavailable.",
+      "useCases": [
+        "Maintenance screens",
+        "Downtime",
+        "503 errors"
+      ],
+      "file": "public/illustrations/server-unavailable.svg",
+      "slug": "server-unavailable"
+    },
+    {
+      "id": "unsupported-configuration",
+      "title": "Unsupported Configuration",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "configuration",
+        "unsupported",
+        "error",
+        "settings"
+      ],
+      "description": "Use when the current configuration is not supported.",
+      "useCases": [
+        "Invalid settings",
+        "Compatibility errors",
+        "Setup validation"
+      ],
+      "file": "public/illustrations/unsupported-configuration.svg",
+      "slug": "unsupported-configuration"
+    },
+    {
+      "id": "missing-dependency",
+      "title": "Missing Dependency",
+      "category": "Error",
+      "type": "error",
+      "tags": [
+        "dependency",
+        "missing",
+        "error",
+        "setup"
+      ],
+      "description": "Use when a required dependency is missing.",
+      "useCases": [
+        "Missing packages",
+        "Prerequisite checks",
+        "Setup blockers"
+      ],
+      "file": "public/illustrations/missing-dependency.svg",
+      "slug": "missing-dependency"
+    },
+    {
+      "id": "no-monitored-items",
+      "title": "No Monitored Items",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "monitoring",
+        "watch",
+        "empty",
+        "items"
+      ],
+      "description": "Use when nothing is being monitored yet.",
+      "useCases": [
+        "Monitoring lists",
+        "Watchlists",
+        "Observability setup"
+      ],
+      "file": "public/illustrations/no-monitored-items.svg",
+      "slug": "no-monitored-items"
+    },
+    {
+      "id": "no-discovered-assets",
+      "title": "No Discovered Assets",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "discovery",
+        "assets",
+        "empty",
+        "scan"
+      ],
+      "description": "Use when asset discovery found nothing.",
+      "useCases": [
+        "Asset discovery",
+        "Inventory scans",
+        "Attack-surface views"
+      ],
+      "file": "public/illustrations/no-discovered-assets.svg",
+      "slug": "no-discovered-assets"
+    },
+    {
+      "id": "no-connected-sources",
+      "title": "No Connected Sources",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "sources",
+        "connected",
+        "empty",
+        "integration"
+      ],
+      "description": "Use when no data sources are connected.",
+      "useCases": [
+        "Source connectors",
+        "Data onboarding",
+        "Integration hubs"
+      ],
+      "file": "public/illustrations/no-connected-sources.svg",
+      "slug": "no-connected-sources"
+    },
+    {
+      "id": "no-linked-systems",
+      "title": "No Linked Systems",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "linked",
+        "systems",
+        "empty",
+        "connections"
+      ],
+      "description": "Use when no systems are linked.",
+      "useCases": [
+        "System links",
+        "Federation setup",
+        "Cross-system mapping"
+      ],
+      "file": "public/illustrations/no-linked-systems.svg",
+      "slug": "no-linked-systems"
+    },
+    {
+      "id": "nothing-matched-filter",
+      "title": "Nothing Matched the Filter",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "filter",
+        "none",
+        "empty",
+        "query"
+      ],
+      "description": "Use when the active filter matches nothing.",
+      "useCases": [
+        "Filtered lists",
+        "Advanced filters",
+        "Segmented views"
+      ],
+      "file": "public/illustrations/nothing-matched-filter.svg",
+      "slug": "nothing-matched-filter"
+    },
+    {
+      "id": "no-anomalies-found",
+      "title": "No Anomalies Found",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "anomalies",
+        "clean",
+        "none",
+        "monitoring"
+      ],
+      "description": "Use when monitoring detects no anomalies.",
+      "useCases": [
+        "Anomaly detection",
+        "Behavior monitoring",
+        "Baseline checks"
+      ],
+      "file": "public/illustrations/no-anomalies-found.svg",
+      "slug": "no-anomalies-found"
+    },
+    {
+      "id": "no-suspicious-activity",
+      "title": "No Suspicious Activity",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "suspicious",
+        "clean",
+        "activity",
+        "safe"
+      ],
+      "description": "Use when no suspicious activity is detected.",
+      "useCases": [
+        "Security monitoring",
+        "User behavior",
+        "Threat feeds"
+      ],
+      "file": "public/illustrations/no-suspicious-activity.svg",
+      "slug": "no-suspicious-activity"
+    },
+    {
+      "id": "no-unusual-behavior",
+      "title": "No Unusual Behavior",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "behavior",
+        "normal",
+        "clean",
+        "baseline"
+      ],
+      "description": "Use when behavior is within normal bounds.",
+      "useCases": [
+        "UEBA",
+        "Behavior analytics",
+        "Trend monitoring"
+      ],
+      "file": "public/illustrations/no-unusual-behavior.svg",
+      "slug": "no-unusual-behavior"
+    },
+    {
+      "id": "no-incidents-detected",
+      "title": "No Incidents Detected",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "incidents",
+        "clean",
+        "none",
+        "security"
+      ],
+      "description": "Use when no incidents have been detected.",
+      "useCases": [
+        "Incident queues",
+        "SOC dashboards",
+        "Security overviews"
+      ],
+      "file": "public/illustrations/no-incidents-detected.svg",
+      "slug": "no-incidents-detected"
+    },
+    {
+      "id": "no-alerts-triggered",
+      "title": "No Alerts Triggered",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "alerts",
+        "clean",
+        "none",
+        "notifications"
+      ],
+      "description": "Use when no alerts have been triggered.",
+      "useCases": [
+        "Alert centers",
+        "Monitoring rules",
+        "On-call views"
+      ],
+      "file": "public/illustrations/no-alerts-triggered.svg",
+      "slug": "no-alerts-triggered"
+    },
+    {
+      "id": "no-threat-detections",
+      "title": "No Threat Detections",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "threats",
+        "clean",
+        "none",
+        "defense"
+      ],
+      "description": "Use when no threats have been detected.",
+      "useCases": [
+        "Threat detection",
+        "EDR / XDR",
+        "Defense dashboards"
+      ],
+      "file": "public/illustrations/no-threat-detections.svg",
+      "slug": "no-threat-detections"
+    },
+    {
+      "id": "no-risk-findings",
+      "title": "No Risk Findings",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "risk",
+        "clean",
+        "findings",
+        "none"
+      ],
+      "description": "Use when a risk assessment finds nothing.",
+      "useCases": [
+        "Risk registers",
+        "Assessment results",
+        "Posture reviews"
+      ],
+      "file": "public/illustrations/no-risk-findings.svg",
+      "slug": "no-risk-findings"
+    },
+    {
+      "id": "no-malware-detections",
+      "title": "No Malware Detections",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "malware",
+        "clean",
+        "none",
+        "scan"
+      ],
+      "description": "Use when a scan finds no malware.",
+      "useCases": [
+        "Antivirus scans",
+        "File scanning",
+        "Endpoint checks"
+      ],
+      "file": "public/illustrations/no-malware-detections.svg",
+      "slug": "no-malware-detections"
+    },
+    {
+      "id": "no-indicators-found",
+      "title": "No Indicators Found",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "indicators",
+        "ioc",
+        "none",
+        "clean"
+      ],
+      "description": "Use when no indicators of compromise are found.",
+      "useCases": [
+        "IOC hunting",
+        "Threat intel",
+        "Detection rules"
+      ],
+      "file": "public/illustrations/no-indicators-found.svg",
+      "slug": "no-indicators-found"
+    },
+    {
+      "id": "no-investigation-results",
+      "title": "No Investigation Results",
+      "category": "Monitoring",
+      "type": "security",
+      "tags": [
+        "investigation",
+        "results",
+        "none",
+        "case"
+      ],
+      "description": "Use when an investigation returns no results.",
+      "useCases": [
+        "Case management",
+        "Forensics",
+        "Threat hunting"
+      ],
+      "file": "public/illustrations/no-investigation-results.svg",
+      "slug": "no-investigation-results"
+    },
+    {
+      "id": "no-users-found",
+      "title": "No Users Found",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "users",
+        "identity",
+        "empty",
+        "directory"
+      ],
+      "description": "Use when no users match the current view.",
+      "useCases": [
+        "User directories",
+        "Member lists",
+        "Identity search"
+      ],
+      "file": "public/illustrations/no-users-found.svg",
+      "slug": "no-users-found"
+    },
+    {
+      "id": "no-groups-found",
+      "title": "No Groups Found",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "groups",
+        "identity",
+        "empty",
+        "teams"
+      ],
+      "description": "Use when no groups exist or match.",
+      "useCases": [
+        "Group management",
+        "Team lists",
+        "Directory groups"
+      ],
+      "file": "public/illustrations/no-groups-found.svg",
+      "slug": "no-groups-found"
+    },
+    {
+      "id": "no-roles-found",
+      "title": "No Roles Found",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "roles",
+        "identity",
+        "empty",
+        "rbac"
+      ],
+      "description": "Use when no roles are defined.",
+      "useCases": [
+        "Role management",
+        "RBAC setup",
+        "Permission roles"
+      ],
+      "file": "public/illustrations/no-roles-found.svg",
+      "slug": "no-roles-found"
+    },
+    {
+      "id": "no-identities-synced",
+      "title": "No Identities Synced",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "identity",
+        "sync",
+        "empty",
+        "directory"
+      ],
+      "description": "Use when no identities have been synced.",
+      "useCases": [
+        "Directory sync",
+        "SCIM provisioning",
+        "Identity import"
+      ],
+      "file": "public/illustrations/no-identities-synced.svg",
+      "slug": "no-identities-synced"
+    },
+    {
+      "id": "no-inactive-users",
+      "title": "No Inactive Users",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "inactive",
+        "users",
+        "clean",
+        "none"
+      ],
+      "description": "Use when there are no inactive users.",
+      "useCases": [
+        "Inactivity reports",
+        "Account hygiene",
+        "License reviews"
+      ],
+      "file": "public/illustrations/no-inactive-users.svg",
+      "slug": "no-inactive-users"
+    },
+    {
+      "id": "no-stale-accounts",
+      "title": "No Stale Accounts",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "stale",
+        "accounts",
+        "clean",
+        "hygiene"
+      ],
+      "description": "Use when no stale accounts are found.",
+      "useCases": [
+        "Account cleanup",
+        "Dormant accounts",
+        "Access hygiene"
+      ],
+      "file": "public/illustrations/no-stale-accounts.svg",
+      "slug": "no-stale-accounts"
+    },
+    {
+      "id": "no-locked-accounts",
+      "title": "No Locked Accounts",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "locked",
+        "accounts",
+        "clean",
+        "none"
+      ],
+      "description": "Use when no accounts are locked.",
+      "useCases": [
+        "Lockout reports",
+        "Account status",
+        "Login security"
+      ],
+      "file": "public/illustrations/no-locked-accounts.svg",
+      "slug": "no-locked-accounts"
+    },
+    {
+      "id": "no-privileged-accounts",
+      "title": "No Privileged Accounts",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "privileged",
+        "admin",
+        "accounts",
+        "none"
+      ],
+      "description": "Use when no privileged accounts exist in scope.",
+      "useCases": [
+        "PAM reviews",
+        "Admin audits",
+        "Least-privilege checks"
+      ],
+      "file": "public/illustrations/no-privileged-accounts.svg",
+      "slug": "no-privileged-accounts"
+    },
+    {
+      "id": "no-orphaned-accounts",
+      "title": "No Orphaned Accounts",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "orphaned",
+        "accounts",
+        "clean",
+        "ownerless"
+      ],
+      "description": "Use when no orphaned accounts are found.",
+      "useCases": [
+        "Ownership audits",
+        "Joiner-mover-leaver",
+        "Account reviews"
+      ],
+      "file": "public/illustrations/no-orphaned-accounts.svg",
+      "slug": "no-orphaned-accounts"
+    },
+    {
+      "id": "no-external-users",
+      "title": "No External Users",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "external",
+        "guests",
+        "users",
+        "none"
+      ],
+      "description": "Use when there are no external users.",
+      "useCases": [
+        "Guest access",
+        "B2B collaboration",
+        "External sharing"
+      ],
+      "file": "public/illustrations/no-external-users.svg",
+      "slug": "no-external-users"
+    },
+    {
+      "id": "no-disabled-users",
+      "title": "No Disabled Users",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "disabled",
+        "users",
+        "none",
+        "status"
+      ],
+      "description": "Use when no user accounts are disabled.",
+      "useCases": [
+        "Account status",
+        "Deactivation reports",
+        "Directory hygiene"
+      ],
+      "file": "public/illustrations/no-disabled-users.svg",
+      "slug": "no-disabled-users"
+    },
+    {
+      "id": "no-admin-roles",
+      "title": "No Admin Roles",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "admin",
+        "roles",
+        "none",
+        "privilege"
+      ],
+      "description": "Use when no administrator roles are assigned.",
+      "useCases": [
+        "Admin governance",
+        "Role assignments",
+        "Privilege reviews"
+      ],
+      "file": "public/illustrations/no-admin-roles.svg",
+      "slug": "no-admin-roles"
+    },
+    {
+      "id": "no-access-paths",
+      "title": "No Access Paths",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "access",
+        "paths",
+        "graph",
+        "none"
+      ],
+      "description": "Use when no access paths are found to a resource.",
+      "useCases": [
+        "Access-path analysis",
+        "Attack-path graphs",
+        "Entitlement mapping"
+      ],
+      "file": "public/illustrations/no-access-paths.svg",
+      "slug": "no-access-paths"
+    },
+    {
+      "id": "no-login-activity",
+      "title": "No Login Activity",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "login",
+        "activity",
+        "none",
+        "auth"
+      ],
+      "description": "Use when there is no login activity.",
+      "useCases": [
+        "Login history",
+        "Session logs",
+        "Sign-in reports"
+      ],
+      "file": "public/illustrations/no-login-activity.svg",
+      "slug": "no-login-activity"
+    },
+    {
+      "id": "no-authentication-events",
+      "title": "No Authentication Events",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "authentication",
+        "events",
+        "none",
+        "logs"
+      ],
+      "description": "Use when no authentication events are recorded.",
+      "useCases": [
+        "Auth event logs",
+        "SIEM auth feeds",
+        "Sign-in monitoring"
+      ],
+      "file": "public/illustrations/no-authentication-events.svg",
+      "slug": "no-authentication-events"
+    },
+    {
+      "id": "no-mfa-issues",
+      "title": "No MFA Issues",
+      "category": "Identity",
+      "type": "identity",
+      "tags": [
+        "mfa",
+        "clean",
+        "auth",
+        "none"
+      ],
+      "description": "Use when no MFA issues are detected.",
+      "useCases": [
+        "MFA coverage",
+        "Auth posture",
+        "Enrollment reviews"
+      ],
+      "file": "public/illustrations/no-mfa-issues.svg",
+      "slug": "no-mfa-issues"
+    },
+    {
+      "id": "access-denied",
+      "title": "Access Denied",
+      "category": "Access",
+      "type": "identity",
+      "tags": [
+        "access",
+        "denied",
+        "blocked",
+        "permission"
+      ],
+      "description": "Use when the user is not permitted to view a resource.",
+      "useCases": [
+        "403 pages",
+        "Restricted areas",
+        "Permission blocks"
+      ],
+      "file": "public/illustrations/access-denied.svg",
+      "slug": "access-denied"
+    },
+    {
+      "id": "access-request-pending",
+      "title": "Access Request Pending",
+      "category": "Access",
+      "type": "identity",
+      "tags": [
+        "access",
+        "pending",
+        "request",
+        "waiting"
+      ],
+      "description": "Use while an access request awaits approval.",
+      "useCases": [
+        "Access requests",
+        "Approval queues",
+        "Just-in-time access"
+      ],
+      "file": "public/illustrations/access-request-pending.svg",
+      "slug": "access-request-pending"
+    },
+    {
+      "id": "no-access-requests",
+      "title": "No Access Requests",
+      "category": "Access",
+      "type": "identity",
+      "tags": [
+        "access",
+        "requests",
+        "none",
+        "empty"
+      ],
+      "description": "Use when there are no pending access requests.",
+      "useCases": [
+        "Request inboxes",
+        "Approval dashboards",
+        "Access workflows"
+      ],
+      "file": "public/illustrations/no-access-requests.svg",
+      "slug": "no-access-requests"
+    },
+    {
+      "id": "no-permission-entries",
+      "title": "No Permission Entries",
+      "category": "Access",
+      "type": "identity",
+      "tags": [
+        "permissions",
+        "entries",
+        "empty",
+        "acl"
+      ],
+      "description": "Use when a resource has no permission entries.",
+      "useCases": [
+        "ACL views",
+        "Permission tables",
+        "Sharing settings"
+      ],
+      "file": "public/illustrations/no-permission-entries.svg",
+      "slug": "no-permission-entries"
+    },
+    {
+      "id": "no-risky-permissions",
+      "title": "No Risky Permissions",
+      "category": "Access",
+      "type": "identity",
+      "tags": [
+        "permissions",
+        "risk",
+        "clean",
+        "none"
+      ],
+      "description": "Use when no risky permissions are found.",
+      "useCases": [
+        "Permission risk",
+        "Entitlement reviews",
+        "Access analytics"
+      ],
+      "file": "public/illustrations/no-risky-permissions.svg",
+      "slug": "no-risky-permissions"
+    },
+    {
+      "id": "no-excessive-permissions",
+      "title": "No Excessive Permissions",
+      "category": "Access",
+      "type": "identity",
+      "tags": [
+        "permissions",
+        "excessive",
+        "clean",
+        "least-privilege"
+      ],
+      "description": "Use when no excessive permissions are detected.",
+      "useCases": [
+        "Least-privilege audits",
+        "Right-sizing access",
+        "Entitlement cleanup"
+      ],
+      "file": "public/illustrations/no-excessive-permissions.svg",
+      "slug": "no-excessive-permissions"
+    },
+    {
+      "id": "no-permission-changes",
+      "title": "No Permission Changes",
+      "category": "Access",
+      "type": "identity",
+      "tags": [
+        "permissions",
+        "changes",
+        "none",
+        "audit"
+      ],
+      "description": "Use when no permission changes have occurred.",
+      "useCases": [
+        "Change tracking",
+        "Permission drift",
+        "Audit windows"
+      ],
+      "file": "public/illustrations/no-permission-changes.svg",
+      "slug": "no-permission-changes"
+    },
+    {
+      "id": "no-entitlement-issues",
+      "title": "No Entitlement Issues",
+      "category": "Access",
+      "type": "identity",
+      "tags": [
+        "entitlements",
+        "clean",
+        "none",
+        "access"
+      ],
+      "description": "Use when no entitlement issues are found.",
+      "useCases": [
+        "Entitlement management",
+        "Access certification",
+        "Governance"
+      ],
+      "file": "public/illustrations/no-entitlement-issues.svg",
+      "slug": "no-entitlement-issues"
+    },
+    {
+      "id": "no-permission-inheritance-issues",
+      "title": "No Inheritance Issues",
+      "category": "Access",
+      "type": "identity",
+      "tags": [
+        "inheritance",
+        "permissions",
+        "clean",
+        "tree"
+      ],
+      "description": "Use when no permission-inheritance issues exist.",
+      "useCases": [
+        "Inheritance analysis",
+        "Folder ACLs",
+        "Nested groups"
+      ],
+      "file": "public/illustrations/no-permission-inheritance-issues.svg",
+      "slug": "no-permission-inheritance-issues"
+    },
+    {
+      "id": "no-access-violations",
+      "title": "No Access Violations",
+      "category": "Access",
+      "type": "identity",
+      "tags": [
+        "access",
+        "violations",
+        "clean",
+        "none"
+      ],
+      "description": "Use when no access violations are detected.",
+      "useCases": [
+        "Violation monitoring",
+        "Policy enforcement",
+        "Access audits"
+      ],
+      "file": "public/illustrations/no-access-violations.svg",
+      "slug": "no-access-violations"
+    },
+    {
+      "id": "no-sensitive-data-found",
+      "title": "No Sensitive Data Found",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "sensitive",
+        "data",
+        "clean",
+        "scan"
+      ],
+      "description": "Use when no sensitive data is found.",
+      "useCases": [
+        "Data classification",
+        "DLP scans",
+        "Content discovery"
+      ],
+      "file": "public/illustrations/no-sensitive-data-found.svg",
+      "slug": "no-sensitive-data-found"
+    },
+    {
+      "id": "no-exposed-files",
+      "title": "No Exposed Files",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "exposed",
+        "files",
+        "clean",
+        "none"
+      ],
+      "description": "Use when no exposed files are found.",
+      "useCases": [
+        "Exposure scans",
+        "Public access checks",
+        "Data risk"
+      ],
+      "file": "public/illustrations/no-exposed-files.svg",
+      "slug": "no-exposed-files"
+    },
+    {
+      "id": "no-public-links",
+      "title": "No Public Links",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "public",
+        "links",
+        "clean",
+        "sharing"
+      ],
+      "description": "Use when no public links exist.",
+      "useCases": [
+        "Sharing audits",
+        "Link governance",
+        "External exposure"
+      ],
+      "file": "public/illustrations/no-public-links.svg",
+      "slug": "no-public-links"
+    },
+    {
+      "id": "no-shared-files",
+      "title": "No Shared Files",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "shared",
+        "files",
+        "none",
+        "sharing"
+      ],
+      "description": "Use when no files are shared.",
+      "useCases": [
+        "Sharing overviews",
+        "Collaboration audits",
+        "Access reviews"
+      ],
+      "file": "public/illustrations/no-shared-files.svg",
+      "slug": "no-shared-files"
+    },
+    {
+      "id": "no-data-leaks-detected",
+      "title": "No Data Leaks Detected",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "leaks",
+        "data",
+        "clean",
+        "dlp"
+      ],
+      "description": "Use when no data leaks are detected.",
+      "useCases": [
+        "DLP monitoring",
+        "Exfiltration checks",
+        "Leak detection"
+      ],
+      "file": "public/illustrations/no-data-leaks-detected.svg",
+      "slug": "no-data-leaks-detected"
+    },
+    {
+      "id": "no-stale-data",
+      "title": "No Stale Data",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "stale",
+        "data",
+        "clean",
+        "lifecycle"
+      ],
+      "description": "Use when no stale data is found.",
+      "useCases": [
+        "Data lifecycle",
+        "Retention reviews",
+        "Storage hygiene"
+      ],
+      "file": "public/illustrations/no-stale-data.svg",
+      "slug": "no-stale-data"
+    },
+    {
+      "id": "no-unowned-files",
+      "title": "No Unowned Files",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "unowned",
+        "files",
+        "clean",
+        "ownership"
+      ],
+      "description": "Use when all files have an owner.",
+      "useCases": [
+        "Ownership reviews",
+        "Data governance",
+        "Stewardship"
+      ],
+      "file": "public/illustrations/no-unowned-files.svg",
+      "slug": "no-unowned-files"
+    },
+    {
+      "id": "no-large-files",
+      "title": "No Large Files",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "large",
+        "files",
+        "clean",
+        "storage"
+      ],
+      "description": "Use when no oversized files are found.",
+      "useCases": [
+        "Storage optimisation",
+        "Quota reviews",
+        "Capacity checks"
+      ],
+      "file": "public/illustrations/no-large-files.svg",
+      "slug": "no-large-files"
+    },
+    {
+      "id": "no-duplicate-files",
+      "title": "No Duplicate Files",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "duplicate",
+        "files",
+        "clean",
+        "dedupe"
+      ],
+      "description": "Use when no duplicate files are found.",
+      "useCases": [
+        "Deduplication",
+        "Storage cleanup",
+        "Data hygiene"
+      ],
+      "file": "public/illustrations/no-duplicate-files.svg",
+      "slug": "no-duplicate-files"
+    },
+    {
+      "id": "no-classified-items",
+      "title": "No Classified Items",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "classified",
+        "labels",
+        "none",
+        "classification"
+      ],
+      "description": "Use when no items are classified.",
+      "useCases": [
+        "Classification coverage",
+        "Label management",
+        "Sensitivity review"
+      ],
+      "file": "public/illustrations/no-classified-items.svg",
+      "slug": "no-classified-items"
+    },
+    {
+      "id": "no-scanned-repositories",
+      "title": "No Scanned Repositories",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "repositories",
+        "scan",
+        "none",
+        "discovery"
+      ],
+      "description": "Use when no repositories have been scanned.",
+      "useCases": [
+        "Scan coverage",
+        "Repo onboarding",
+        "Data mapping"
+      ],
+      "file": "public/illustrations/no-scanned-repositories.svg",
+      "slug": "no-scanned-repositories"
+    },
+    {
+      "id": "no-folders-at-risk",
+      "title": "No Folders at Risk",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "folders",
+        "risk",
+        "clean",
+        "none"
+      ],
+      "description": "Use when no folders are flagged at risk.",
+      "useCases": [
+        "Folder risk",
+        "Open-access folders",
+        "Permission risk"
+      ],
+      "file": "public/illustrations/no-folders-at-risk.svg",
+      "slug": "no-folders-at-risk"
+    },
+    {
+      "id": "no-suspicious-downloads",
+      "title": "No Suspicious Downloads",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "downloads",
+        "suspicious",
+        "clean",
+        "none"
+      ],
+      "description": "Use when no suspicious downloads are found.",
+      "useCases": [
+        "Download monitoring",
+        "Exfil detection",
+        "Activity review"
+      ],
+      "file": "public/illustrations/no-suspicious-downloads.svg",
+      "slug": "no-suspicious-downloads"
+    },
+    {
+      "id": "no-suspicious-uploads",
+      "title": "No Suspicious Uploads",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "uploads",
+        "suspicious",
+        "clean",
+        "none"
+      ],
+      "description": "Use when no suspicious uploads are found.",
+      "useCases": [
+        "Upload monitoring",
+        "Malware staging",
+        "Activity review"
+      ],
+      "file": "public/illustrations/no-suspicious-uploads.svg",
+      "slug": "no-suspicious-uploads"
+    },
+    {
+      "id": "no-file-changes",
+      "title": "No File Changes",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "file",
+        "changes",
+        "none",
+        "integrity"
+      ],
+      "description": "Use when no file changes are detected.",
+      "useCases": [
+        "File integrity",
+        "Change monitoring",
+        "FIM dashboards"
+      ],
+      "file": "public/illustrations/no-file-changes.svg",
+      "slug": "no-file-changes"
+    },
+    {
+      "id": "no-deleted-items",
+      "title": "No Deleted Items",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "deleted",
+        "trash",
+        "none",
+        "recycle"
+      ],
+      "description": "Use when there are no deleted items.",
+      "useCases": [
+        "Recycle bins",
+        "Deletion logs",
+        "Recovery views"
+      ],
+      "file": "public/illustrations/no-deleted-items.svg",
+      "slug": "no-deleted-items"
+    },
+    {
+      "id": "no-quarantine-items",
+      "title": "No Quarantine Items",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "quarantine",
+        "clean",
+        "none",
+        "isolation"
+      ],
+      "description": "Use when nothing is in quarantine.",
+      "useCases": [
+        "Quarantine queues",
+        "Isolation",
+        "Malware handling"
+      ],
+      "file": "public/illustrations/no-quarantine-items.svg",
+      "slug": "no-quarantine-items"
+    },
+    {
+      "id": "no-protected-resources",
+      "title": "No Protected Resources",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "protected",
+        "resources",
+        "none",
+        "empty"
+      ],
+      "description": "Use when no resources are under protection.",
+      "useCases": [
+        "Protection coverage",
+        "Policy scope",
+        "Security onboarding"
+      ],
+      "file": "public/illustrations/no-protected-resources.svg",
+      "slug": "no-protected-resources"
+    },
+    {
+      "id": "no-vault-items",
+      "title": "No Vault Items",
+      "category": "Data Security",
+      "type": "security",
+      "tags": [
+        "vault",
+        "secrets",
+        "none",
+        "empty"
+      ],
+      "description": "Use when a vault has no stored items.",
+      "useCases": [
+        "Secret vaults",
+        "Credential stores",
+        "Key management"
+      ],
+      "file": "public/illustrations/no-vault-items.svg",
+      "slug": "no-vault-items"
+    },
+    {
+      "id": "no-policies",
+      "title": "No Policies",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "policies",
+        "none",
+        "empty",
+        "governance"
+      ],
+      "description": "Use when no policies are defined.",
+      "useCases": [
+        "Policy management",
+        "Governance setup",
+        "Rule libraries"
+      ],
+      "file": "public/illustrations/no-policies.svg",
+      "slug": "no-policies"
+    },
+    {
+      "id": "no-policy-violations",
+      "title": "No Policy Violations",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "policy",
+        "violations",
+        "clean",
+        "none"
+      ],
+      "description": "Use when no policy violations are found.",
+      "useCases": [
+        "Policy enforcement",
+        "Compliance dashboards",
+        "Violation reports"
+      ],
+      "file": "public/illustrations/no-policy-violations.svg",
+      "slug": "no-policy-violations"
+    },
+    {
+      "id": "no-compliance-issues",
+      "title": "No Compliance Issues",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "compliance",
+        "clean",
+        "none",
+        "audit"
+      ],
+      "description": "Use when no compliance issues are detected.",
+      "useCases": [
+        "Compliance posture",
+        "Framework checks",
+        "Control status"
+      ],
+      "file": "public/illustrations/no-compliance-issues.svg",
+      "slug": "no-compliance-issues"
+    },
+    {
+      "id": "no-audit-records",
+      "title": "No Audit Records",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "audit",
+        "records",
+        "none",
+        "logs"
+      ],
+      "description": "Use when there are no audit records.",
+      "useCases": [
+        "Audit trails",
+        "Compliance logs",
+        "Evidence stores"
+      ],
+      "file": "public/illustrations/no-audit-records.svg",
+      "slug": "no-audit-records"
+    },
+    {
+      "id": "no-audit-trail",
+      "title": "No Audit Trail",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "audit",
+        "trail",
+        "none",
+        "history"
+      ],
+      "description": "Use when no audit trail is available.",
+      "useCases": [
+        "Audit history",
+        "Change trails",
+        "Forensic timelines"
+      ],
+      "file": "public/illustrations/no-audit-trail.svg",
+      "slug": "no-audit-trail"
+    },
+    {
+      "id": "no-review-tasks",
+      "title": "No Review Tasks",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "review",
+        "tasks",
+        "none",
+        "empty"
+      ],
+      "description": "Use when there are no review tasks.",
+      "useCases": [
+        "Access reviews",
+        "Certification campaigns",
+        "Review queues"
+      ],
+      "file": "public/illustrations/no-review-tasks.svg",
+      "slug": "no-review-tasks"
+    },
+    {
+      "id": "no-certifications",
+      "title": "No Certifications",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "certifications",
+        "none",
+        "empty",
+        "attestation"
+      ],
+      "description": "Use when no certifications exist.",
+      "useCases": [
+        "Certification records",
+        "Compliance evidence",
+        "Attestations"
+      ],
+      "file": "public/illustrations/no-certifications.svg",
+      "slug": "no-certifications"
+    },
+    {
+      "id": "no-governance-rules",
+      "title": "No Governance Rules",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "governance",
+        "rules",
+        "none",
+        "policy"
+      ],
+      "description": "Use when no governance rules are configured.",
+      "useCases": [
+        "Governance setup",
+        "Rule engines",
+        "Policy automation"
+      ],
+      "file": "public/illustrations/no-governance-rules.svg",
+      "slug": "no-governance-rules"
+    },
+    {
+      "id": "no-exceptions",
+      "title": "No Exceptions",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "exceptions",
+        "clean",
+        "none",
+        "policy"
+      ],
+      "description": "Use when no exceptions are recorded.",
+      "useCases": [
+        "Exception tracking",
+        "Policy waivers",
+        "Risk acceptance"
+      ],
+      "file": "public/illustrations/no-exceptions.svg",
+      "slug": "no-exceptions"
+    },
+    {
+      "id": "no-remediation-tasks",
+      "title": "No Remediation Tasks",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "remediation",
+        "tasks",
+        "clean",
+        "none"
+      ],
+      "description": "Use when there are no remediation tasks.",
+      "useCases": [
+        "Remediation queues",
+        "Fix tracking",
+        "Risk closure"
+      ],
+      "file": "public/illustrations/no-remediation-tasks.svg",
+      "slug": "no-remediation-tasks"
+    },
+    {
+      "id": "no-attestation-records",
+      "title": "No Attestation Records",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "attestation",
+        "records",
+        "none",
+        "empty"
+      ],
+      "description": "Use when there are no attestation records.",
+      "useCases": [
+        "Attestation history",
+        "Certification logs",
+        "Compliance evidence"
+      ],
+      "file": "public/illustrations/no-attestation-records.svg",
+      "slug": "no-attestation-records"
+    },
+    {
+      "id": "no-control-failures",
+      "title": "No Control Failures",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "controls",
+        "clean",
+        "none",
+        "failures"
+      ],
+      "description": "Use when no control failures are detected.",
+      "useCases": [
+        "Control testing",
+        "SOC2 / ISO checks",
+        "Compliance status"
+      ],
+      "file": "public/illustrations/no-control-failures.svg",
+      "slug": "no-control-failures"
+    },
+    {
+      "id": "no-findings",
+      "title": "No Findings",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "findings",
+        "clean",
+        "none",
+        "audit"
+      ],
+      "description": "Use when an assessment produced no findings.",
+      "useCases": [
+        "Assessment results",
+        "Audit findings",
+        "Pen-test reports"
+      ],
+      "file": "public/illustrations/no-findings.svg",
+      "slug": "no-findings"
+    },
+    {
+      "id": "no-investigations",
+      "title": "No Investigations",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "investigations",
+        "none",
+        "empty",
+        "cases"
+      ],
+      "description": "Use when no investigations are open.",
+      "useCases": [
+        "Case queues",
+        "Investigation lists",
+        "SOC workflows"
+      ],
+      "file": "public/illustrations/no-investigations.svg",
+      "slug": "no-investigations"
+    },
+    {
+      "id": "no-approvals-pending",
+      "title": "No Approvals Pending",
+      "category": "Compliance",
+      "type": "compliance",
+      "tags": [
+        "approvals",
+        "pending",
+        "clean",
+        "none"
+      ],
+      "description": "Use when no approvals are awaiting action.",
+      "useCases": [
+        "Approval inboxes",
+        "Workflow queues",
+        "Sign-off dashboards"
+      ],
+      "file": "public/illustrations/no-approvals-pending.svg",
+      "slug": "no-approvals-pending"
+    },
+    {
+      "id": "no-reports",
+      "title": "No Reports",
+      "category": "Reports",
+      "type": "reports",
+      "tags": [
+        "reports",
+        "none",
+        "empty",
+        "documents"
+      ],
+      "description": "Use when no reports have been created.",
+      "useCases": [
+        "Report libraries",
+        "Saved reports",
+        "Reporting home"
+      ],
+      "file": "public/illustrations/no-reports.svg",
+      "slug": "no-reports"
+    },
+    {
+      "id": "no-report-data",
+      "title": "No Report Data",
+      "category": "Reports",
+      "type": "reports",
+      "tags": [
+        "report",
+        "data",
+        "empty",
+        "none"
+      ],
+      "description": "Use when a report has no data.",
+      "useCases": [
+        "Report renderers",
+        "Scheduled reports",
+        "Export previews"
+      ],
+      "file": "public/illustrations/no-report-data.svg",
+      "slug": "no-report-data"
+    },
+    {
+      "id": "empty-chart",
+      "title": "Empty Chart",
+      "category": "Reports",
+      "type": "reports",
+      "tags": [
+        "chart",
+        "empty",
+        "none",
+        "graph"
+      ],
+      "description": "Use when a chart has no series to plot.",
+      "useCases": [
+        "Chart widgets",
+        "Analytics tiles",
+        "Visualisation panels"
+      ],
+      "file": "public/illustrations/empty-chart.svg",
+      "slug": "empty-chart"
+    },
+    {
+      "id": "no-analytics",
+      "title": "No Analytics",
+      "category": "Reports",
+      "type": "reports",
+      "tags": [
+        "analytics",
+        "empty",
+        "none",
+        "metrics"
+      ],
+      "description": "Use when analytics data is unavailable.",
+      "useCases": [
+        "Analytics dashboards",
+        "Usage insights",
+        "Reporting suites"
+      ],
+      "file": "public/illustrations/no-analytics.svg",
+      "slug": "no-analytics"
+    },
+    {
+      "id": "no-trends-available",
+      "title": "No Trends Available",
+      "category": "Reports",
+      "type": "reports",
+      "tags": [
+        "trends",
+        "empty",
+        "none",
+        "timeseries"
+      ],
+      "description": "Use when no trend data is available.",
+      "useCases": [
+        "Trend charts",
+        "Time-series views",
+        "Forecast panels"
+      ],
+      "file": "public/illustrations/no-trends-available.svg",
+      "slug": "no-trends-available"
+    },
+    {
+      "id": "no-insights",
+      "title": "No Insights",
+      "category": "Reports",
+      "type": "reports",
+      "tags": [
+        "insights",
+        "empty",
+        "none",
+        "analytics"
+      ],
+      "description": "Use when no insights are available yet.",
+      "useCases": [
+        "Insight panels",
+        "Recommendations",
+        "AI summaries"
+      ],
+      "file": "public/illustrations/no-insights.svg",
+      "slug": "no-insights"
+    },
+    {
+      "id": "no-metrics",
+      "title": "No Metrics",
+      "category": "Reports",
+      "type": "reports",
+      "tags": [
+        "metrics",
+        "empty",
+        "none",
+        "kpi"
+      ],
+      "description": "Use when no metrics are available.",
+      "useCases": [
+        "KPI tiles",
+        "Scorecards",
+        "Metric dashboards"
+      ],
+      "file": "public/illustrations/no-metrics.svg",
+      "slug": "no-metrics"
+    },
+    {
+      "id": "no-baseline",
+      "title": "No Baseline",
+      "category": "Reports",
+      "type": "reports",
+      "tags": [
+        "baseline",
+        "empty",
+        "none",
+        "reference"
+      ],
+      "description": "Use when no baseline has been established.",
+      "useCases": [
+        "Baseline setup",
+        "Comparison bases",
+        "Anomaly baselines"
+      ],
+      "file": "public/illustrations/no-baseline.svg",
+      "slug": "no-baseline"
+    },
+    {
+      "id": "no-comparison-data",
+      "title": "No Comparison Data",
+      "category": "Reports",
+      "type": "reports",
+      "tags": [
+        "comparison",
+        "empty",
+        "none",
+        "benchmark"
+      ],
+      "description": "Use when there is nothing to compare against.",
+      "useCases": [
+        "A/B comparisons",
+        "Period-over-period",
+        "Benchmarks"
+      ],
+      "file": "public/illustrations/no-comparison-data.svg",
+      "slug": "no-comparison-data"
+    },
+    {
+      "id": "no-summary-available",
+      "title": "No Summary Available",
+      "category": "Reports",
+      "type": "reports",
+      "tags": [
+        "summary",
+        "empty",
+        "none",
+        "overview"
+      ],
+      "description": "Use when no summary can be produced.",
+      "useCases": [
+        "Summary panels",
+        "Executive overviews",
+        "Digest views"
+      ],
+      "file": "public/illustrations/no-summary-available.svg",
+      "slug": "no-summary-available"
+    },
+    {
+      "id": "no-tasks",
+      "title": "No Tasks",
+      "category": "Workflow",
+      "type": "workflow",
+      "tags": [
+        "tasks",
+        "none",
+        "empty",
+        "todo"
+      ],
+      "description": "Use when there are no tasks.",
+      "useCases": [
+        "Task lists",
+        "To-do panels",
+        "Work queues"
+      ],
+      "file": "public/illustrations/no-tasks.svg",
+      "slug": "no-tasks"
+    },
+    {
+      "id": "no-assigned-reviews",
+      "title": "No Assigned Reviews",
+      "category": "Workflow",
+      "type": "workflow",
+      "tags": [
+        "reviews",
+        "assigned",
+        "none",
+        "empty"
+      ],
+      "description": "Use when no reviews are assigned to the user.",
+      "useCases": [
+        "Review assignments",
+        "My reviews",
+        "Approval work"
+      ],
+      "file": "public/illustrations/no-assigned-reviews.svg",
+      "slug": "no-assigned-reviews"
+    },
+    {
+      "id": "no-comments",
+      "title": "No Comments",
+      "category": "Workflow",
+      "type": "workflow",
+      "tags": [
+        "comments",
+        "none",
+        "empty",
+        "discussion"
+      ],
+      "description": "Use when there are no comments.",
+      "useCases": [
+        "Comment threads",
+        "Discussions",
+        "Review notes"
+      ],
+      "file": "public/illustrations/no-comments.svg",
+      "slug": "no-comments"
+    },
+    {
+      "id": "no-tickets",
+      "title": "No Tickets",
+      "category": "Workflow",
+      "type": "workflow",
+      "tags": [
+        "tickets",
+        "none",
+        "empty",
+        "support"
+      ],
+      "description": "Use when there are no tickets.",
+      "useCases": [
+        "Ticket queues",
+        "Support inboxes",
+        "Issue lists"
+      ],
+      "file": "public/illustrations/no-tickets.svg",
+      "slug": "no-tickets"
+    },
+    {
+      "id": "no-workflows",
+      "title": "No Workflows",
+      "category": "Workflow",
+      "type": "workflow",
+      "tags": [
+        "workflows",
+        "none",
+        "empty",
+        "automation"
+      ],
+      "description": "Use when no workflows are defined.",
+      "useCases": [
+        "Workflow builders",
+        "Automation lists",
+        "Process maps"
+      ],
+      "file": "public/illustrations/no-workflows.svg",
+      "slug": "no-workflows"
+    },
+    {
+      "id": "no-automations",
+      "title": "No Automations",
+      "category": "Workflow",
+      "type": "workflow",
+      "tags": [
+        "automations",
+        "none",
+        "empty",
+        "rules"
+      ],
+      "description": "Use when no automations are configured.",
+      "useCases": [
+        "Automation rules",
+        "Triggers",
+        "Playbooks"
+      ],
+      "file": "public/illustrations/no-automations.svg",
+      "slug": "no-automations"
+    },
+    {
+      "id": "no-queued-jobs",
+      "title": "No Queued Jobs",
+      "category": "Workflow",
+      "type": "workflow",
+      "tags": [
+        "jobs",
+        "queue",
+        "none",
+        "empty"
+      ],
+      "description": "Use when the job queue is empty.",
+      "useCases": [
+        "Job queues",
+        "Batch runs",
+        "Processing pipelines"
+      ],
+      "file": "public/illustrations/no-queued-jobs.svg",
+      "slug": "no-queued-jobs"
+    },
+    {
+      "id": "no-run-history",
+      "title": "No Run History",
+      "category": "Workflow",
+      "type": "workflow",
+      "tags": [
+        "runs",
+        "history",
+        "none",
+        "empty"
+      ],
+      "description": "Use when there is no run history.",
+      "useCases": [
+        "Pipeline runs",
+        "Job history",
+        "Execution logs"
+      ],
+      "file": "public/illustrations/no-run-history.svg",
+      "slug": "no-run-history"
+    },
+    {
+      "id": "no-approvals",
+      "title": "No Approvals",
+      "category": "Workflow",
+      "type": "workflow",
+      "tags": [
+        "approvals",
+        "none",
+        "empty",
+        "signoff"
+      ],
+      "description": "Use when there are no approvals to show.",
+      "useCases": [
+        "Approval lists",
+        "Sign-off queues",
+        "Gate reviews"
+      ],
+      "file": "public/illustrations/no-approvals.svg",
+      "slug": "no-approvals"
+    },
+    {
+      "id": "no-escalations",
+      "title": "No Escalations",
+      "category": "Workflow",
+      "type": "workflow",
+      "tags": [
+        "escalations",
+        "clean",
+        "none",
+        "priority"
+      ],
+      "description": "Use when there are no escalations.",
+      "useCases": [
+        "Escalation queues",
+        "On-call",
+        "Priority handling"
+      ],
+      "file": "public/illustrations/no-escalations.svg",
+      "slug": "no-escalations"
+    },
+    {
+      "id": "drag-and-drop",
+      "title": "Drag and Drop",
+      "category": "File Actions",
+      "type": "action",
+      "tags": [
+        "drag",
+        "drop",
+        "upload",
+        "dropzone",
+        "file"
+      ],
+      "description": "Use for a drag-and-drop upload area.",
+      "useCases": [
+        "File drop zones",
+        "Upload areas",
+        "Bulk import screens"
+      ],
+      "file": "public/illustrations/drag-and-drop.svg",
+      "slug": "drag-and-drop"
+    },
+    {
+      "id": "upload",
+      "title": "Upload",
+      "category": "File Actions",
+      "type": "action",
+      "tags": [
+        "upload",
+        "cloud",
+        "transfer",
+        "file"
+      ],
+      "description": "Use for uploading content to the cloud.",
+      "useCases": [
+        "Cloud upload",
+        "File sync",
+        "Media upload"
+      ],
+      "file": "public/illustrations/upload.svg",
+      "slug": "upload"
+    },
+    {
+      "id": "upload-file",
+      "title": "Upload File",
+      "category": "File Actions",
+      "type": "action",
+      "tags": [
+        "upload",
+        "file",
+        "document",
+        "import",
+        "attach"
+      ],
+      "description": "Use for uploading a single file.",
+      "useCases": [
+        "File upload",
+        "Attach file",
+        "Document import"
+      ],
+      "file": "public/illustrations/upload-file.svg",
+      "slug": "upload-file"
+    },
+    {
+      "id": "upload-csv",
+      "title": "Upload CSV",
+      "category": "File Actions",
+      "type": "action",
+      "tags": [
+        "upload",
+        "csv",
+        "spreadsheet",
+        "import",
+        "data"
+      ],
+      "description": "Use for uploading or importing a CSV / spreadsheet file.",
+      "useCases": [
+        "CSV import",
+        "Bulk data upload",
+        "Spreadsheet import"
+      ],
+      "file": "public/illustrations/upload-csv.svg",
+      "slug": "upload-csv"
+    },
+    {
+      "id": "copy",
+      "title": "Copy",
+      "category": "File Actions",
+      "type": "action",
+      "tags": [
+        "copy",
+        "duplicate",
+        "clone",
+        "files"
+      ],
+      "description": "Use for copying or duplicating an item.",
+      "useCases": [
+        "Copy actions",
+        "Duplicate records",
+        "Clone items"
+      ],
+      "file": "public/illustrations/copy.svg",
+      "slug": "copy"
+    },
+    {
+      "id": "file-deleted",
+      "title": "File Deleted",
+      "category": "File Actions",
+      "type": "action",
+      "tags": [
+        "delete",
+        "file",
+        "trash",
+        "removed"
+      ],
+      "description": "Use to confirm a file has been deleted.",
+      "useCases": [
+        "Delete confirmation",
+        "Removed items",
+        "Trash actions"
+      ],
+      "file": "public/illustrations/file-deleted.svg",
+      "slug": "file-deleted"
+    }
+  ]
+}

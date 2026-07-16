@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lepidus — Blank State Illustration Library</title>
+<meta name="description" content="A developer-friendly library of soft, enterprise-grade blank-state illustrations for data security, identity, permissions, compliance, audit, reports and SaaS empty and error states.">
+<link rel="preconnect" href="#">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236E77C4'/%3E%3Cpath d='M16 6l7 3v5c0 5-3 8-7 9-4-1-7-4-7-9V9z' fill='%23fff' opacity='.92'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip-link" href="#gallery">Skip to gallery</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Lepidus illustration library home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M16 6l7 3v5c0 5-3 8-7 9-4-1-7-4-7-9V9z" fill="#fff" opacity=".95"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>Lepidus</strong>
+        <em>Blank State Library</em>
+      </span>
+    </a>
+    <nav class="header-actions" aria-label="Library actions">
+      <button class="btn btn-ghost" id="favBtn" aria-pressed="false">
+        <span class="ico" aria-hidden="true">★</span> Favorites <span class="count-pill" id="favCount">0</span>
+      </button>
+      <button class="btn btn-ghost" id="bulkBtn">Downloads</button>
+      <button class="btn btn-icon" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">
+        <span class="ico theme-ico" aria-hidden="true"></span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Enterprise empty &amp; error states</p>
+        <h1>A calm, consistent illustration system for the moments a screen has nothing to show.</h1>
+        <p class="lede">130 original vector blank-states for data security, identity, permissions, compliance, audit, reporting and everyday SaaS. One visual language, editable SVG, and PNG export at any size.</p>
+        <div class="hero-search">
+          <span class="search-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
+          <input id="search" type="search" placeholder="Search by use case, e.g. “no alerts”, “access denied”, “audit”…" aria-label="Search illustrations" autocomplete="off">
+          <kbd class="kbd">/</kbd>
+        </div>
+        <ul class="hero-stats" role="list">
+          <li><b id="statCount">130</b><span>Illustrations</span></li>
+          <li><b id="statCats">9</b><span>Categories</span></li>
+          <li><b>SVG + PNG</b><span>Every asset</span></li>
+        </ul>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-card" id="heroArt"></div>
+        <div class="hero-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLBAR -->
+  <section class="toolbar" id="gallery">
+    <div class="wrap">
+      <div class="filter-row">
+        <div class="chips" id="categoryChips" role="tablist" aria-label="Filter by category"></div>
+      </div>
+      <div class="filter-row filter-row-2">
+        <div class="seg" id="typeSeg" role="group" aria-label="Filter by state type"></div>
+        <div class="toolbar-right">
+          <label class="switch-mini">
+            <input type="checkbox" id="favOnly"> <span>Favorites only</span>
+          </label>
+          <div class="result-count" id="resultCount" aria-live="polite">130 illustrations</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="wrap gallery-wrap">
+    <div class="gallery" id="grid" role="list"></div>
+    <div class="empty-results" id="emptyResults" hidden>
+      <p>No illustrations match your search.</p>
+      <button class="btn btn-soft" id="clearFilters">Clear filters</button>
+    </div>
+  </section>
+
+  <section class="wrap recent-wrap" id="recentWrap" hidden>
+    <h2 class="section-h">Recently viewed</h2>
+    <div class="rail" id="recentRail" role="list"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <span class="brand-mark small" aria-hidden="true"><svg viewBox="0 0 32 32" width="20" height="20"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M16 6l7 3v5c0 5-3 8-7 9-4-1-7-4-7-9V9z" fill="#fff" opacity=".95"/></svg></span>
+      <strong>Lepidus Blank State Illustration Library</strong>
+      <p>Original editable SVGs, one unified visual language. Build products that feel calm even when there's nothing to show.</p>
+    </div>
+    <div class="footer-actions">
+      <button class="btn btn-soft" id="footZip">Download all SVGs (.zip)</button>
+      <button class="btn btn-soft" id="footJson">Download JSON manifest</button>
+    </div>
+  </div>
+</footer>
+
+<!-- DETAIL / EXPORT MODAL -->
+<div class="modal-root" id="modal" hidden>
+  <div class="modal-scrim" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal-close btn-icon" data-close aria-label="Close">✕</button>
+    <div class="modal-nav">
+      <button class="nav-arrow" id="prevBtn" aria-label="Previous illustration">‹</button>
+      <button class="nav-arrow" id="nextBtn" aria-label="Next illustration">›</button>
+    </div>
+    <div class="modal-grid">
+      <div class="preview-col">
+        <div class="stage" id="stage" data-bg="light">
+          <div class="stage-art" id="stageArt"></div>
+        </div>
+        <div class="stage-controls">
+          <div class="seg small" id="bgSeg" role="group" aria-label="Preview background">
+            <button data-bg="light" class="is-active">Light canvas</button>
+            <button data-bg="transparent">Transparent</button>
+            <button data-bg="dark">Dark</button>
+          </div>
+        </div>
+      </div>
+      <div class="detail-col">
+        <div class="detail-head">
+          <span class="chip chip-cat" id="mCategory"></span>
+          <span class="chip chip-type" id="mType"></span>
+          <button class="fav-toggle" id="mFav" aria-pressed="false" aria-label="Save to favorites">★</button>
+        </div>
+        <h2 id="mTitle"></h2>
+        <p class="detail-desc" id="mDesc"></p>
+
+        <div class="detail-block">
+          <h3>Recommended use</h3>
+          <ul class="use-list" id="mUses"></ul>
+        </div>
+
+        <div class="detail-block">
+          <h3>Tags</h3>
+          <div class="tag-cloud" id="mTags"></div>
+        </div>
+
+        <div class="detail-block export-block">
+          <h3>Export</h3>
+          <div class="presets" id="presets" role="group" aria-label="Preset sizes">
+            <button data-size="128">128</button>
+            <button data-size="256" class="is-active">256</button>
+            <button data-size="512">512</button>
+            <button data-size="1024">1024</button>
+            <button data-size="2048">2048</button>
+          </div>
+          <div class="size-row">
+            <label class="field">
+              <span>Width</span>
+              <input type="number" id="expW" min="16" max="8192" value="256">
+            </label>
+            <button class="lock-btn is-locked" id="lockBtn" aria-pressed="true" aria-label="Lock aspect ratio" title="Lock aspect ratio">
+              <span class="lock-ico" aria-hidden="true">🔒</span>
+            </button>
+            <label class="field">
+              <span>Height</span>
+              <input type="number" id="expH" min="16" max="8192" value="215">
+            </label>
+            <span class="px-hint">px</span>
+          </div>
+          <label class="switch-row">
+            <input type="checkbox" id="expTransparent" checked>
+            <span>Transparent background (PNG)</span>
+          </label>
+          <label class="switch-row">
+            <input type="checkbox" id="expLightBg">
+            <span>Light canvas background</span>
+          </label>
+          <div class="export-actions">
+            <button class="btn btn-primary" id="dlPng">Download PNG</button>
+            <button class="btn btn-secondary" id="dlSvg">Download SVG</button>
+          </div>
+          <div class="copy-actions">
+            <button class="btn btn-ghost small" id="copyName">Copy filename</button>
+            <button class="btn btn-ghost small" id="copySvg">Copy SVG code</button>
+            <button class="btn btn-ghost small" id="copyMeta">Copy metadata</button>
+          </div>
+          <p class="filename-hint">Saves as <code id="fnHint">slug.svg</code></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BULK / DOWNLOADS DRAWER -->
+<div class="modal-root" id="bulk" hidden>
+  <div class="modal-scrim" data-close-bulk></div>
+  <div class="drawer" role="dialog" aria-modal="true" aria-labelledby="bulkTitle">
+    <button class="modal-close btn-icon" data-close-bulk aria-label="Close">✕</button>
+    <h2 id="bulkTitle">Downloads &amp; packs</h2>
+    <p class="drawer-lede">Export the whole set, a single category, or the machine-readable manifest.</p>
+    <div class="drawer-block">
+      <h3>Everything</h3>
+      <div class="drawer-actions">
+        <button class="btn btn-primary" id="allSvgZip">All SVGs (.zip)</button>
+        <button class="btn btn-secondary" id="allJson">JSON manifest</button>
+      </div>
+    </div>
+    <div class="drawer-block">
+      <h3>Category packs</h3>
+      <div class="pack-grid" id="packGrid"></div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="assets/illustrations-data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
