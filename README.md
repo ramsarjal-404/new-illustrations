@@ -1,7 +1,7 @@
 # Lepidus — Blank State Illustration Library
 
 A developer-friendly library of **136 original, editable-vector illustrations** for
-data security, identity & access, permission analysis, compliance, audit, reporting and everyday
+data security, identity & access, permission analysis,  compliance, audit, reporting and everyday
 enterprise SaaS empty/error states.
 
 Every illustration is a **true SVG vector** (paths, shapes and gradients) — not a wrapper around an
